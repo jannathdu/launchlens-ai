@@ -1,0 +1,13 @@
+review_id,language,review_text,rating,price_jpy
+R001,Japanese,風量は十分ですが音が少し大きいです,3,3280
+R002,Japanese,軽くて持ち運びやすく夏に便利です,5,2980
+R003,Japanese,バッテリーが説明より早く切れました,2,3480
+R004,Japanese,首にかけても重くなく快適です,4,3280
+R005,Japanese,充電時間が長いので改善してほしいです,3,3180
+R006,Japanese,デザインは良いですが説明書が分かりにくいです,3,3680
+R007,English,Good airflow but the motor is too noisy,3,3290
+R008,English,Lightweight and comfortable for commuting,5,2990
+R009,English,Battery life is shorter than advertised,2,3490
+R010,English,Good value but the packaging arrived damaged,3,3190
+R011,English,The fan is useful but needs clearer safety instructions,3,3590
+R012,English,Quiet mode works well and the product feels durable,5,3690
